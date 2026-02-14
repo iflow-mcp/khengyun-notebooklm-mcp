@@ -3,7 +3,7 @@ requires = ["setuptools>=65.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "notebooklm-mcp"
+name = "iflow-mcp_khengyun-notebooklm-mcp"
 version = "2.0.11"
 description = "FastMCP v2 server for NotebookLM automation with modern async support"
 readme = "README.md"

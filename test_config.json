@@ -1,0 +1,1 @@
+{"default_notebook_id": "test-notebook-id", "headless": true, "debug": false, "timeout": 30, "auth": {"profile_dir": "./chrome_profile_test"}}
